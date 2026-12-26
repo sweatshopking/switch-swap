@@ -149,6 +149,11 @@ sudo ./install.sh   # installs the binary, service, menu entry and icons
 
 Release packages are built on the oldest supported systems (Ubuntu 22.04 and Fedora 41) so they run on everything newer: `packaging/build-in-containers.sh` builds them locally with podman or docker, exactly as the GitHub workflow does.
 
+## Support
+
+Switch Swap is free, and always will be. If you'd like to say thanks anyway, you can
+[buy me a coffee](https://buymeacoffee.com/sweatshopking).
+
 ## License
 
 Switch Swap is free software under the [GNU General Public License v3.0 or later](LICENSE).
