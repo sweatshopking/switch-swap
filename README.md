@@ -8,6 +8,8 @@
 
 Plug in a Nintendo Switch Pro Controller, an 8BitDo, a PlayStation pad or almost anything else, pick it in Switch Swap, and choose **Play as Xbox controller**. From then on, every game sees a standard wired Xbox 360 controller: Xbox button prompts, the confirm button where Xbox games expect it, triggers that work as triggers, and rumble that still reaches your hands. Your choice is remembered for that controller, over USB and Bluetooth, after every reboot.
 
+Free, always. If you'd like to say thanks, you can [buy me a coffee](https://buymeacoffee.com/sweatshopking).
+
 <p align="center">
   <img src="docs/screenshots/main.png" alt="Switch Swap with a Pro Controller set to play as an Xbox controller" width="560">
 </p>
@@ -148,11 +150,6 @@ sudo ./install.sh   # installs the binary, service, menu entry and icons
 `cargo test -- --include-ignored` also runs the end-to-end tests against the kernel, which need write access to `/dev/uinput`.
 
 Release packages are built on the oldest supported systems (Ubuntu 22.04 and Fedora 41) so they run on everything newer: `packaging/build-in-containers.sh` builds them locally with podman or docker, exactly as the GitHub workflow does.
-
-## Support
-
-Switch Swap is free, and always will be. If you'd like to say thanks anyway, you can
-[buy me a coffee](https://buymeacoffee.com/sweatshopking).
 
 ## License
 
